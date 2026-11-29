@@ -195,6 +195,7 @@ Happy Coding 🚀
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Ashwani557/Leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashwani557/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/Ashwani557/Leetcode/tree/master/2332-the-latest-time-to-catch-a-bus) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -226,6 +227,7 @@ Happy Coding 🚀
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Ashwani557/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Ashwani557/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3864-minimum-cost-to-partition-a-binary-string](https://github.com/Ashwani557/Leetcode/tree/master/3864-minimum-cost-to-partition-a-binary-string) |
 ## Recursion
@@ -453,6 +455,7 @@ Happy Coding 🚀
 | [2149-rearrange-array-elements-by-sign](https://github.com/Ashwani557/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2810-faulty-keyboard](https://github.com/Ashwani557/Leetcode/tree/master/2810-faulty-keyboard) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Ashwani557/Leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Ashwani557/Leetcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Bracket Sequences
 |  |
