@@ -89,6 +89,7 @@ Happy Coding 🚀
 | [0120-triangle](https://github.com/Ashwani557/Leetcode/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ashwani557/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0162-find-peak-element](https://github.com/Ashwani557/Leetcode/tree/master/0162-find-peak-element) |
+| [0229-majority-element-ii](https://github.com/Ashwani557/Leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Ashwani557/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0330-patching-array](https://github.com/Ashwani557/Leetcode/tree/master/0330-patching-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ashwani557/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -159,6 +160,7 @@ Happy Coding 🚀
 | [0001-two-sum](https://github.com/Ashwani557/Leetcode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/Ashwani557/Leetcode/tree/master/0041-first-missing-positive) |
 | [0142-linked-list-cycle-ii](https://github.com/Ashwani557/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0229-majority-element-ii](https://github.com/Ashwani557/Leetcode/tree/master/0229-majority-element-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/Ashwani557/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ashwani557/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Ashwani557/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -251,6 +253,7 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Ashwani557/Leetcode/tree/master/0148-sort-list) |
+| [0229-majority-element-ii](https://github.com/Ashwani557/Leetcode/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ashwani557/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ashwani557/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Ashwani557/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -388,6 +391,7 @@ Happy Coding 🚀
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Ashwani557/Leetcode/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Ashwani557/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Ashwani557/Leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1854-maximum-population-year](https://github.com/Ashwani557/Leetcode/tree/master/1854-maximum-population-year) |
@@ -539,4 +543,8 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Ashwani557/Leetcode/tree/master/1267-count-servers-that-communicate) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Ashwani557/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
