@@ -273,6 +273,7 @@ Happy Coding 🚀
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Ashwani557/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Ashwani557/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Ashwani557/Leetcode/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Ashwani557/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/Ashwani557/Leetcode/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ashwani557/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/Ashwani557/Leetcode/tree/master/2706-buy-two-chocolates) |
@@ -439,6 +440,7 @@ Happy Coding 🚀
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Ashwani557/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Ashwani557/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Ashwani557/Leetcode/tree/master/1882-process-tasks-using-servers) |
+| [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Ashwani557/Leetcode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ashwani557/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Ashwani557/Leetcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Counting Sort
