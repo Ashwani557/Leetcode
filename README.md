@@ -374,6 +374,7 @@ Happy Coding 🚀
 | [0020-valid-parentheses](https://github.com/Ashwani557/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Ashwani557/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Ashwani557/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/Ashwani557/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/Ashwani557/Leetcode/tree/master/0844-backspace-string-compare) |
@@ -557,6 +558,7 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [1267-count-servers-that-communicate](https://github.com/Ashwani557/Leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -574,8 +576,10 @@ Happy Coding 🚀
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
