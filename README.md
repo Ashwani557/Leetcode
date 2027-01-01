@@ -312,6 +312,7 @@ Happy Coding 🚀
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Ashwani557/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Ashwani557/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Ashwani557/Leetcode/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Ashwani557/Leetcode/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Ashwani557/Leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Ashwani557/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Ashwani557/Leetcode/tree/master/0875-koko-eating-bananas) |
@@ -586,4 +587,8 @@ Happy Coding 🚀
 | [0094-binary-tree-inorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Ashwani557/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ashwani557/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
